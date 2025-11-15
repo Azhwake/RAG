@@ -1,0 +1,8 @@
+<a href="/documents/upload/">Upload new document</a>
+<br><br>
+
+<ul>
+    {% for doc in documents %}
+        <li>{{ doc.file.name }}</li>
+    {% endfor %}
+</ul>
