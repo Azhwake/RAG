@@ -59,7 +59,7 @@ ROOT_URLCONF = 'ragbot.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [BASE_DIR / 'ragbot' / 'templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [

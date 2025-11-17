@@ -1,0 +1,18 @@
+{% extends 'ragbot/base.html' %}
+
+{% block title %}Home - RAG Demo{% endblock %}
+
+{% block content %}
+  <h1>Welcome to the RAG Demo</h1>
+  <p>This app reads PDFs, splits them into small pieces, and creates embeddings (fingerprints) for each piece.</p>
+
+  <ul>
+    <li><a href="/documents/">View uploaded documents</a></li>
+    <li><a href="/documents/upload/">Upload a new PDF</a></li>
+  </ul>
+
+  <section>
+    <h2>Quick notes</h2>
+    <p>The upload page will extract text and (if configured) call OpenAI to create embeddings for each chunk.</p>
+  </section>
+{% endblock %}

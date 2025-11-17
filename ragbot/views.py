@@ -1,4 +1,7 @@
-from django.http import HttpResponse
+from django.shortcuts import render
 
 def home(request):
-    return HttpResponse("Hello Ashwaq! Django is running ")
+    return render(request, 'ragbot/home.html')
+
+def about(request):
+    return render(request, 'ragbot/about.html')
