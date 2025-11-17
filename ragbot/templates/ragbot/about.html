@@ -1,0 +1,15 @@
+{% extends 'ragbot/base.html' %}
+
+{% block title %}About - RAG Demo{% endblock %}
+
+{% block content %}
+  <h1>About this project</h1>
+  <p>Simple Retrieval-Augmented-Generation (RAG) demo built with Django. Upload PDFs, the app extracts text and stores chunks with embeddings.</p>
+
+  <h2>Current capabilities</h2>
+  <ul>
+    <li>PDF upload and text extraction</li>
+    <li>Chunking and embedding creation (via OpenAI) on upload</li>
+    <li>Background page extraction task (Celery) — embeddings not created in that path yet</li>
+  </ul>
+{% endblock %}
