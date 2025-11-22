@@ -1,8 +1,9 @@
 from django.db import models
-from django.conf import settings
+from django.conf import settings 
+from django.contrib.auth.models import User
 
 class Document(models.Model):
-    uploader = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    uploader = models.ForeignKey(User, on_delete=models.CASCADE, null=True, blank=True)
     file = models.FileField(upload_to='docs/')
     title = models.CharField(max_length=512, blank=True)
     uploaded_at = models.DateTimeField(auto_now_add=True)

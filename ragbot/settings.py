@@ -129,4 +129,4 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 CELERY_BROKER_URL = 'redis://localhost:6379/0'   # change for Docker
 CELERY_RESULT_BACKEND = 'redis://localhost:6379/0'
 
-OPENAI_API_KEY = "your-real-api-key-here"
+# OPENAI_API_KEY = "your-real-api-key-here"
