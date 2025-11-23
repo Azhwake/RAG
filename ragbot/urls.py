@@ -23,4 +23,6 @@ urlpatterns = [
     path('about/', about, name='about'),
     path('admin/', admin.site.urls),
     path('documents/', include(('documents.urls', 'documents'), namespace='documents')),
+    path('users/', include('users.urls')),
+
 ]
